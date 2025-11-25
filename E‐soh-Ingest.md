@@ -1,10 +1,10 @@
 # Ingesting data to E-soh
 
-* Whitelisiting
-* API reference Link
+* Whitelisiting your Public IP
+* Acess API reference https://observations.meteogate.eu/ingest/
 * Choose bufr or json
-* Validateing your ingest
+* Validateing your ingest 
 * Upload
 
-
 * Do I find my data in the OGC-API EDR
+https://observations.meteogate.eu/docs
