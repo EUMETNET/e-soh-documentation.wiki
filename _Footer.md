@@ -1,0 +1,1 @@
+All questions concerning E-soh could be pointed to [support-eumetnet-esoh@met.no](mailto:support-eumetnet-esoh@met.no)
