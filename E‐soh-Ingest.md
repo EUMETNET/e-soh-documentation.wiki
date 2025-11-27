@@ -1,6 +1,4 @@
-
-
-Until further notice all data that goes trough E-soh should be uploaded by a national Met service (NMS).
+Until further notice all data that goes trough E-soh should be uploaded by a national Met service (NMS). All stations will be given a WIGOS-ID if it is not present. Wigos ID will be built by the system as 0-[nationalcode]-0-[nationalid]. If a valid WIGOS id is found, this will be used in the further steps. Stations without a valid WIGOS-id, registered to the the OSCAR database will not be validataed by WIS 2.0. All parameters need to be written as element names following the CF convetion. MEteorological paramters in bufr files will be converted by the system before ingested to the database.    
 
 ### Whitelisiting your Public IP
 Access control is done by whitelisting the ingest API endpoint. This is done by the E-soh management team. For your NMS to be whitelisted, please send your public IP (preferably a test server, and one where your system will be running), the name of your NMS and the name of your technical kontact point to [support-eumetnet-esoh@met.no](mailto:support-eumetnet-esoh@met.no). You will be alerted when this is taken care of.
@@ -32,6 +30,8 @@ Your ingested data is now ready to be requested by the OGC-API EDR https://obser
 
 
 ### Ingesting JSON 
+
+The json formating used in this step is reusing the information sent to WIS2.0. It contains relevant metadata for making efficient request and trough the API. The work neded is a bit more complex.    
 
 * Build and validate your ingest string against the json schemas using https://observations.meteogate.eu/ingest/docs#/default/post_json_json_post 
 
