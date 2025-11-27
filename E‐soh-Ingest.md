@@ -8,12 +8,9 @@ Access control is done by whitelisting the ingest API endpoint. This is done by 
 ### Access API reference documentation
 https://observations.meteogate.eu/ingest/docs is the API referance documentation for uploading observations. 
 
-### Choose format to ingest
-E-soh ingest supports two different formats. The widely supported BUFR format and a newly developed json format that is aligned with the json formating used in WIS2.0, for publishing messages via MQTT.
+E-soh ingest supports two different formats. The widely supported BUFR format and a newly developed json format that is aligned with the json formating used in WIS2.0, for publishing messages via MQTT. Choose the one that fits your needs best.  
 
-Choose the one that fits your needs best.  
-
-### INGESTING BUFR
+### Ingesting BUFR
 
 Both hourly observations as sent to GTS and additional subhourly data can be uploaded using the same method. Expand the bufr field in the API reference documentation, and press try it out. 
 
@@ -28,23 +25,22 @@ Use any standard tool for uploading your json structure. In our examples we use 
 The bufr file will be uploaded, all needed metadata will be extracted and stored in the storage backend of E-soh. 
 This step should be made automatic in your production line. We do not recommend to upload all your files manually.   
 
-
 Your data will be publisched to WIS2.0, both as hourly CORE data and as singe observations trough RECOMENDED
 `ADD LINK TO CENTER-ID and TOPIC `
-
 
 Your ingested data is now ready to be requested by the OGC-API EDR https://observations.meteogate.eu/docs 
 
 
-
-### INGESTING JSON 
+### Ingesting JSON 
 
 * Build and validate your ingest string against the json schemas using https://observations.meteogate.eu/ingest/docs#/default/post_json_json_post 
+
 * Build your system for uploading data. 
+
 * Use a json validator to ensure that the json is valid.
 
 * Upload
 Use any standard tool for uploading your json structure. In our examples we use curl. This works.
 
-* Do I find my data in the OGC-API EDR
-The bufr file will be uploaded, all needed metadata will be extracted and stored in the storage backend of E-soh. Ready to be requested by the OGC-API EDR. https://observations.meteogate.eu/docs 
+## Request your data trough OGC-API EDR
+Your data will be uploaded, all needed metadata will be extracted and stored in the storage backend of E-soh. Ready to be requested by the OGC-API EDR. https://observations.meteogate.eu/docs 
