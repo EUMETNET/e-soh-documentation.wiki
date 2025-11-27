@@ -1,4 +1,4 @@
-## How to get started
+
 
 Until further notice all data that goes trough E-soh should be uploaded by a national Met service (NMS).
 
