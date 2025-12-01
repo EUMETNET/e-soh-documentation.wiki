@@ -1,10 +1,10 @@
-## E-soh 
+## E-SOH 
 
-E-soh is a interface and Application Programming Interfaces (API) for accessing meteorological datasets declared as High Value Datasets (HVD) by the EU Implementing Regulation (EU) 2023/138 under the EU Open Data Directive (EU) 2019/1024. E-soh fosters the engagement between data providers and data users for enhancing the understanding of technical solutions being available for sharing and accessing the HVD datasets.
-E-soh provides a sustainable and standardized system for sharing real-time surface weather observations in line with the HVD regulation and WMO WIS 2.0 strategy. The real-time surface weather observations are made available through open web services, so that they can be accessed by anyone.
+E-SOH serves as both an interface and an Application Programming Interface (API) designed to facilitate access to meteorological datasets identified as High Value Datasets (HVD) by the EU Implementing Regulation (EU) 2023/138, in accordance with the EU Open Data Directive (EU) 2019/1024. 
+
+E-SOH promotes collaboration between data providers and users, thereby improving awareness of available technical solutions for sharing and accessing HVD datasets. The platform offers a sustainable and standardised framework for distributing real-time surface weather observations, aligning with both the HVD regulation and the WMO WIS 2.0 strategy. Real-time surface weather data are accessible via open web services, ensuring broad public availability.
 
 ## Near real-time observational data
 
-E-SOH is part of the RODEO project. The goal for this project is to make near real-time weather observations from land based station easily available. The data will be published on both a message queue using [MQTT](https://mqtt.org/) and [EDR](https://ogcapi.ogc.org/edr/) compliant APIs. Metadata will also be made available through [OGC Records](https://ogcapi.ogc.org/records/) APIs. The system architecture is portable, scalable and modular for taking into account possible future extensions to existing networks and datasets (e.g. 3rd party surface observations).
-
+E-SOH is a component of the RODEO project, which aims to make nearly real-time weather observations from land-based stations easily accessible. The data will be distributed via both a message queue using [MQTT](https://mqtt.org/) and through [EDR](https://ogcapi.ogc.org/edr/)-compliant APIs. Additionally, metadata will be provided through [OGC Records](https://ogcapi.ogc.org/records/) APIs. The system's architecture is designed to be portable, scalable, and modular, allowing for future expansion to incorporate new networks and datasets, such as third-party surface observations.
 
